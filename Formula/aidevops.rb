@@ -5,8 +5,8 @@
 class Aidevops < Formula
   desc "AI DevOps Framework - AI-assisted development workflows and automation"
   homepage "https://aidevops.sh"
-  url "https://github.com/marcusquinn/aidevops/archive/refs/tags/v3.39.390.tar.gz"
-  sha256 "ce51c85551d490df89f34cf86b985e9c2c8429f7a096ad9f31b5b40c30f906e0"
+  url "https://github.com/marcusquinn/aidevops/archive/refs/tags/v3.39.391.tar.gz"
+  sha256 "4968e9a6ad6a63fb83949fcb4f07e1e8adeaf5b5fb2324305ee8f1001cad3771"
   license "MIT"
   head "https://github.com/marcusquinn/aidevops.git", branch: "main"
 
